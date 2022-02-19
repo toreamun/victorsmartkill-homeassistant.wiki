@@ -5,9 +5,11 @@ Please update the list if you have an unlisted trap or version. You can find som
 
 | branded model | year | co |trap type | board type | firmware | micro controller | serial | 
 |---|---|---|---|---|---|---|---|
-|[Model M1]|20|no |2 (Mouse Trap) |WEMT| 1.3.2| ?? | WM18XXXXXXXXXXX | 
-|[Model M1]||no| 2 (Mouse Trap) |WEMT| 2.0.17| [esp8266ex] | WM21XXXXXXXXXXX |
+|[M1]|20|no |2 (Mouse Trap) |WEMT| 1.3.2| ?? | WM18XXXXXXXXXXX | 
+|[M1]||no| 2 (Mouse Trap) |WEMT| 2.0.17| [esp8266ex] | WM21XXXXXXXXXXX |
+|[CM2]||| ??? | ??? | ??? | ??? | ??? |
 
 
-[Model M1]: https://www.victorpest.com/smart-kill-electronic-mouse-trap-m1
+[M1]: https://www.victorpest.com/smart-kill-electronic-mouse-trap-m1
+[CM2]: https://www.victorpest.com/victor-smart-kill-electronic-rat-traps
 [esp8266ex]: https://www.espressif.com/en/products/socs/esp8266
