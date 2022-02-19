@@ -7,7 +7,7 @@ Please update the list if you have an unlisted trap or version. You can find som
 |---|---|---|---|---|---|---|---|
 ||???|20|2 (Mouse Trap) |WEMT| 1.3.2| ?? | WM18XXXXXXXXXXX | 
 ||[M1]|| 2 (Mouse Trap) |WEMT| 2.0.17| [esp8266ex] | WM21XXXXXXXXXXX |
-||[M2]|| ??? |WEMT| 2.0.17| [esp8266ex] | ??? |
+|[FCC-SNA-M2]|[M2]|| ??? |WEMT| ??? | [esp8266ex] | ??? |
 ||[CM2]|| ??? | ??? | ??? | ??? | ??? |
 
 [FCC-SNA-M2]: https://fcc.report/FCC-ID/SNA-M2
