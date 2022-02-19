@@ -10,20 +10,21 @@ Please update the list if you have an unlisted trap or version. You can find som
 |[SNA-M2]|[M2]|| ??? |WEMT| ??? | | ??? |
 ||[CM2]|| ??? | ??? | ??? | ??? | ??? |
 
-# Model M1 and Model M2
+# Model M1 and M2
 - Victor® Smart-Kill™ Electronic Mouse Trap Model: [M1]
 - Victor® Smart-Kill™ Electronic Rat Trap Model: [M2]
 - Contains FCC ID: [2ADHKATWINC1510]
 - Module Manufacturer: ATMEL
 - Module Designation: ATWINC1510
 
-
+# Model CM1 and CM2
+- Victor® Smart-Kill™ Wi-Fi Electronic Mouse Trap Model: [CM1]
+- Victor® Smart-Kill™ Electronic Rat Trap Model: [CM2]
 
 [SNA-M2]: https://fcc.report/FCC-ID/SNA-M2
 [2ADHKATWINC1510]: https://fcc.report/FCC-ID/2ADHKATWINC1510
 
 [M1]: https://www.victorpest.com/smart-kill-electronic-mouse-trap-m1
-
 [M2]: https://www.victorpest.com/smart-kill-electronic-rat-trap-m2
 
 [CM1]: https://www.victorpest.com/victor-smart-kill-electronic-mouse-trap
