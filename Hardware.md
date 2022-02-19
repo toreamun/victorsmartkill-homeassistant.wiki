@@ -1,14 +1,23 @@
 
 # List of known traps
 
-Please update the list if you have an unlisted trap or version. You can find some of the details (trap_type, trap_type_verbose, board_type and firmware_version) by going to device info and downloading diagnostics. Branded model is the name printed on your trap. Year is the year from FCC report. You can find the serial number in the app. You do not have to provide the full serial number. Just fill inn ??? if you don't know the micro controller type (can be found in FCC-report).
+Please update the list if you have an unlisted trap or version. You can find some of the details (trap_type, trap_type_verbose, board_type and firmware_version) by going to device info and downloading diagnostics. Branded model is the name printed on your trap. Year is the year from FCC report. You can find the serial number in the app. You do not have to provide the full serial number. Just fill inn ??? if you don't know.
 
 | FCC | branded model | year | trap type | board type | firmware | micro controller | serial | 
 |---|---|---|---|---|---|---|---|
 ||???|20|2 (Mouse Trap) |WEMT| 1.3.2| ATWINC1510? | WM18XXXXXXXXXXX | 
 ||[M1]|| 2 (Mouse Trap) |WEMT| 2.0.17| [esp8266ex] | WM21XXXXXXXXXXX |
-|[SNA-M2]|[M2]|| ??? |WEMT| ??? | [esp8266ex] | ??? |
+|[SNA-M2]|[M2]|| ??? |WEMT| ??? | | ??? |
 ||[CM2]|| ??? | ??? | ??? | ??? | ??? |
+
+# Model M1 and Model M2
+- Victor® Smart-Kill™ Electronic Mouse Trap Model: [M1]
+- Victor® Smart-Kill™ Electronic Rat Trap Model: [M2]
+- Contains FCC ID: [2ADHKATWINC1510]
+- Module Manufacturer: ATMEL
+- Module Designation: ATWINC1510
+
+
 
 [SNA-M2]: https://fcc.report/FCC-ID/SNA-M2
 [2ADHKATWINC1510]: https://fcc.report/FCC-ID/2ADHKATWINC1510
