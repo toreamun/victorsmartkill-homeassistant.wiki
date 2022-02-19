@@ -1,9 +1,9 @@
 
 # List of known traps
 
-Please update the list if you have an unlisted trap or version. You can find some of the details (trap_type, trap_type_verbose, board_type and firmware_version) by going to device info and downloading diagnostics. Branded model is the name printed on your trap. Year is the year you bought the trap (see install_date in diagnostics if you need to refresh your memory). You can find the serial number in the app. You do not have to provide the full serial number. Just fill inn ??? if you don't know the micro controller type.
+Please update the list if you have an unlisted trap or version. You can find some of the details (trap_type, trap_type_verbose, board_type and firmware_version) by going to device info and downloading diagnostics. Branded model is the name printed on your trap. Year is the year you bought the trap (see install_date in diagnostics if you need to refresh your memory). Country is the country where the trap was sold. You can find the serial number in the app. You do not have to provide the full serial number. Just fill inn ??? if you don't know the micro controller type.
 
-| branded model | year | trap type | board type | firmware | micro controller | serial | 
-|---|---|---|---|---|---|---|
-|Model M1|2020 |2 (Mouse Trap) |WEMT| 1.3.2| ?? | WM18XXXXXXXXXXX | 
-|Model M1|| 2 (Mouse Trap) |WEMT| 2.0.17| esp8266ex | WM21XXXXXXXXXXX |
+| branded model | year | country |trap type | board type | firmware | micro controller | serial | 
+|---|---|---|---|---|---|---|---|
+|Model M1|2020|no |2 (Mouse Trap) |WEMT| 1.3.2| ?? | WM18XXXXXXXXXXX | 
+|Model M1||no| 2 (Mouse Trap) |WEMT| 2.0.17| esp8266ex | WM21XXXXXXXXXXX |
