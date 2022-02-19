@@ -7,7 +7,7 @@ Please update the list if you have an unlisted trap or version. You can find som
 |---|---|---|---|---|---|---|---|
 ||???|20|2 (Mouse Trap) |WEMT| 1.3.2| ATWINC1510? | WM18XXXXXXXXXXX | 
 ||[M1]|| 2 (Mouse Trap) |WEMT| 2.0.17| [esp8266ex] | WM21XXXXXXXXXXX |
-|[SNA-M2]|[M2]|| ??? |WEMT| ??? | | ??? |
+|[SNA-M2]|[M2]|| ??? |???| ??? | | ??? |
 ||[CM2]|| ??? | ??? | ??? | ??? | ??? |
 
 # Model M1 and M2
