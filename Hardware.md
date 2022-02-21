@@ -53,6 +53,7 @@ Please update the list if you have an unlisted trap or different firmware or ser
 |---|---|---|---|---|---|
 | [M1] | 2 (Mouse Trap) | WEMT | 1.3.2 | WM18XXXXXXXXXXX | yes |
 | [M1] | 2 (Mouse Trap) | WEMT | 2.0.17 | WM21XXXXXXXXXXX | no |
+| [M2] | 1 (Rat Trap) | WERT | 2.0.17 | WR21XXXXXXXXXXX | no |
 
 
 [M1]: https://www.victorpest.com/smart-kill-electronic-mouse-trap-m1
