@@ -56,6 +56,7 @@ Please update the list if you have an unlisted trap or different firmware or ser
 | [M1] | 2 (Mouse Trap) | WEMT | 2.0.17 | WM22XXXXXXXXXXX | no |
 | [M1] | 2 (Mouse Trap) | WEMT | 2.0.17 | WM23XXXXXXXXXXX | no |
 | [M2] | 1 (Rat Trap) | WERT | 1.3.3 | WR19XXXXXXXXXXX | yes|
+| [M2] | 1 (Rat Trap) | WERT | 2.0.17 | WR20XXXXXXXXXXX | no |
 | [M2] | 1 (Rat Trap) | WERT | 2.0.17 | WR21XXXXXXXXXXX | no |
 
 
