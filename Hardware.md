@@ -10,6 +10,8 @@ Controller board of M1 (mouse) and M2 (rat) seems to be the same or very similar
 
 Both boards is identified as WEMT by the VictorPest Cloud API, but it seems like the first version has firmware 1 and the second has firmware 2. The second version does not report temperature.
 
+> **Note:** the two versions also differ in how they handle TLS to the cloud. The first version validates the server certificate in its Wi-Fi module against its own root store, which can cut it off from the cloud permanently. See [The cloud kill switch](The-cloud-kill-switch).
+
 The first version has more expensive MCUs that drains less power when in deep mode. This is according to data sheets. It could be interesting to do a test.
 
 ## First version
